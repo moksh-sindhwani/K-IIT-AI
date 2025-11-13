@@ -1,0 +1,16 @@
+{
+  "short_name": "KIIT AI",
+  "name": "KIIT World School AI Counselor",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2563EB",
+  "background_color": "#ffffff",
+  "description": "An AI-powered chatbot to answer questions about KIIT World School."
+}

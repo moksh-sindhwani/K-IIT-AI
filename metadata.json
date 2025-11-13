@@ -1,0 +1,7 @@
+{
+  "name": "KIIT World School AI Counselor",
+  "description": "An AI-powered chatbot to answer questions about KIIT World School, assist with admissions inquiries, and provide information based on a comprehensive knowledge base.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
